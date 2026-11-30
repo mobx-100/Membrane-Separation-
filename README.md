@@ -5,7 +5,7 @@ permeability and CO₂/N₂ selectivity targets in `Carbon_Capture_ml.ipynb`.
 
 ## Project layout
 
-- `src/` contains React dashboard.
+- `src/` contains the React dashboard.
 - `main.py` provides the FastAPI endpoints used by the React dashboard.
 - `backend/` contains the Stage 1 feature pipeline and model-training entry point.
 - `stage2_engine.py` contains the countercurrent 1D ODE solver, inverse design,
